@@ -3769,19 +3769,21 @@
             false.
             </li>
             <li>If the |active track flag| equals true, then run the following steps:
-            </li>
-            <li>Use the [=parent media source=]'s [=mirror if necessary=] algorithm to run the
-            following step in {{Window}}:
               <ol>
-                <li>If the {{HTMLMediaElement}}'s {{HTMLMediaElement/readyState}} attribute is
-                greater than {{HTMLMediaElement/HAVE_CURRENT_DATA}}, then set the
-                {{HTMLMediaElement}}'s {{HTMLMediaElement/readyState}} attribute to
-                {{HTMLMediaElement/HAVE_METADATA}}.
-                  <p class="note">
-                    Per <a def-id="ready-states"></a> [[HTML]] logic, {{HTMLMediaElement}}'s
-                    {{HTMLMediaElement/readyState}} changes may trigger events on the
-                    HTMLMediaElement.
-                  </p>
+                <li>Use the [=parent media source=]'s [=mirror if necessary=] algorithm to run the
+                following step in {{Window}}:
+                  <ol>
+                    <li>If the {{HTMLMediaElement}}'s {{HTMLMediaElement/readyState}} attribute is
+                    greater than {{HTMLMediaElement/HAVE_CURRENT_DATA}}, then set the
+                    {{HTMLMediaElement}}'s {{HTMLMediaElement/readyState}} attribute to
+                    {{HTMLMediaElement/HAVE_METADATA}}.
+                      <p class="note">
+                      Per <a def-id="ready-states"></a> [[HTML]] logic, {{HTMLMediaElement}}'s
+                      {{HTMLMediaElement/readyState}} changes may trigger events on the
+                      HTMLMediaElement.
+                      </p>
+                    </li>
+                  </ol>
                 </li>
               </ol>
             </li>
