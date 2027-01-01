@@ -1424,11 +1424,11 @@
                         </dt>
                         <dd>
                           <ol>
-                            <li>Set {{HTMLMediaElement/[[channel with worker]]}} null.
+                            <li>Set {{HTMLMediaElement/[[channel with worker]]}} to null.
                             </li>
-                            <li>Set {{HTMLMediaElement/[[port to worker]]}} null.
+                            <li>Set {{HTMLMediaElement/[[port to worker]]}} to null.
                             </li>
-                            <li>Set {{MediaSource/[[port to main]]}} null.
+                            <li>Set {{MediaSource/[[port to main]]}} to null.
                             </li>
                             <li>Set the {{MediaSource/readyState}} attribute to
                             {{ReadyState/""open""}}.
@@ -1491,9 +1491,9 @@
                     <li>Notify the {{MediaSource}} using an internal `detach` message posted to
                     {{HTMLMediaElement/[[port to worker]]}}.
                     </li>
-                    <li>Set {{HTMLMediaElement/[[port to worker]]}} null.
+                    <li>Set {{HTMLMediaElement/[[port to worker]]}} to null.
                     </li>
-                    <li>Set {{HTMLMediaElement/[[channel with worker]]}} null.
+                    <li>Set {{HTMLMediaElement/[[channel with worker]]}} to null.
                     </li>
                     <li>The implicit message handler for this `detach` notification runs the
                     remainder of these steps in the {{DedicatedWorkerGlobalScope}} {{MediaSource}}.
@@ -1508,7 +1508,7 @@
                 </dd>
               </dl>
             </li>
-            <li>Set {{MediaSource/[[port to main]]}} null.
+            <li>Set {{MediaSource/[[port to main]]}} to null.
             </li>
             <li>Set the {{MediaSource/readyState}} attribute to {{ReadyState/""closed""}}.
             </li>
